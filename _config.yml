@@ -1,4 +1,8 @@
 title: BeatLock
-description: 按下就响的节拍器：听几秒自动跟上，播放中持续微调
+description: BeatLock 节拍器：iPhone 听歌测 BPM 自动对拍，Android 基础节拍器，Apple Watch 跟拍头振动
 theme: jekyll-theme-minimal
 lang: zh-CN
+url: https://peterchen1997.github.io
+baseurl: /beatlock-site
+plugins:
+  - jekyll-seo-tag
