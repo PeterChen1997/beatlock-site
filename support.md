@@ -42,7 +42,7 @@ description: BeatLock 节拍器的对拍延迟、蓝牙校准、Listen 听歌对
 ## Listen 自动跟拍
 
 **Q：哪一端有 Listen？要钱吗？**
-只有 iPhone 版（iOS 18 及以上）有，2.5 起免费、不限次数。Android 版是基础节拍器，不开麦克风，没有 Listen。
+iPhone 版（iOS 18 及以上，2.5 起免费、不限次数）和 Android 版（2.6 起，免费、不限次数）都有。Android 版第一次用会先自动校准一次手机的声音延迟。
 
 **Q：Listen 没听出来怎么办？**
 BeatLock 听 3–8 秒；鼓点明确的音乐成功率最高，无鼓的前奏、极慢的段落、
@@ -81,7 +81,7 @@ BeatLock 听 3–8 秒；鼓点明确的音乐成功率最高，无鼓的前奏�
 
 **Q：免费能用什么？**
 基础节拍器（20–300 BPM、拍号、细分、全部 8 种音色、Tap、预设最多 3 首、拍点微调、手动延迟补偿、
-背景闪烁、触感反馈、后台播放、Apple Watch 振动），iPhone 版另有 **Listen 听歌对拍（不限次）**。Android 版没有 Listen。
+背景闪烁、触感反馈、后台播放、Apple Watch 振动），以及 **Listen 听歌对拍（不限次）**——iPhone 版和 Android 版（2.6 起）都有。
 
 **Q：Go 和 Pro 分别多了什么？**
 Go：自定义分组、节奏型、Swing、复节奏、人声报数、大拍数、逐步提速、预设不限数量。
